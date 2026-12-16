@@ -1,0 +1,100 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5b11a58205ec3474ca216360e9fa74a8, type: 3}
+  m_Name: Items Shared Data
+  m_EditorClassIdentifier: Unity.Localization::UnityEngine.Localization.Tables.SharedTableData
+  m_TableCollectionName: Items
+  m_TableCollectionNameGuidString: 9d5b36254377f4086ab725c71a8e12c8
+  m_Entries:
+  - m_Id: 330293248
+    m_Key: ITEM_BERRY_TITLE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 330293249
+    m_Key: ITEM_BERRY_DESC
+    m_Metadata:
+      m_Items: []
+  - m_Id: 330293250
+    m_Key: ITEM_BANANA_TITLE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 330293251
+    m_Key: ITEM_BANANA_DESC
+    m_Metadata:
+      m_Items: []
+  - m_Id: 334487552
+    m_Key: ITEM_MOTH_TITLE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 334487553
+    m_Key: ITEM_MOTH_DESC
+    m_Metadata:
+      m_Items: []
+  - m_Id: 334487554
+    m_Key: ITEM_PHONE_TITLE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 334487555
+    m_Key: ITEM_PHONE_DESC
+    m_Metadata:
+      m_Items: []
+  - m_Id: 334487556
+    m_Key: ITEM_PIGGY_TITLE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 334487557
+    m_Key: ITEM_PIGGY_DESC
+    m_Metadata:
+      m_Items: []
+  - m_Id: 334487558
+    m_Key: ITEM_ACORN_TITLE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 334487559
+    m_Key: ITEM_ACORN_DESC
+    m_Metadata:
+      m_Items: []
+  - m_Id: 334487560
+    m_Key: ITEM_ICE_TITLE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 334487561
+    m_Key: ITEM_ICE_DESC
+    m_Metadata:
+      m_Items: []
+  - m_Id: 334487562
+    m_Key: ITEM_HOURGLASS_TITLE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 334487563
+    m_Key: ITEM_HOURGLASS_DESC
+    m_Metadata:
+      m_Items: []
+  - m_Id: 334487564
+    m_Key: AURA_FREEZE_HINT
+    m_Metadata:
+      m_Items: []
+  - m_Id: 334487565
+    m_Key: AURA_HASTE_HINT
+    m_Metadata:
+      m_Items: []
+  m_Metadata:
+    m_Items: []
+  m_KeyGenerator:
+    rid: 2630758967883071751
+  references:
+    version: 2
+    RefIds:
+    - rid: 2630758967883071751
+      type: {class: DistributedUIDGenerator, ns: UnityEngine.Localization.Tables, asm: Unity.Localization}
+      data:
+        m_CustomEpoch: 1797437612984

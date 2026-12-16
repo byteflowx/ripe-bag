@@ -1,0 +1,32 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 84246495c40584922838d48f2e6800d7, type: 3}
+  m_Name: RunRules
+  m_EditorClassIdentifier: Domain::App.Scripts.Domain.Runs.RunRules
+  _days: 15
+  _bagSlots: 6
+  _startCoins: 15
+  _offersPerDay: 3
+  _waitPrice: 1
+  _saleTakesDay: 1
+  _fairEvery: 5
+  _fairMultiplier: 2
+  _starThresholds: 460000006e000000a0000000i
+  _tutorialOffers:
+  - _items:
+    - {fileID: 11400000, guid: 59d35e1b4b42848d1a2b1d2214fbb7a0, type: 2}
+    - {fileID: 11400000, guid: 53e1efedcad4443f7b33aaaeab962ee1, type: 2}
+    - {fileID: 11400000, guid: 2ceb8925d7d364ad396f5e6e13273a12, type: 2}
+  - _items:
+    - {fileID: 11400000, guid: 53e1efedcad4443f7b33aaaeab962ee1, type: 2}
+    - {fileID: 11400000, guid: d8b94589f183945849aea280a68a9f91, type: 2}
+    - {fileID: 11400000, guid: 59d35e1b4b42848d1a2b1d2214fbb7a0, type: 2}

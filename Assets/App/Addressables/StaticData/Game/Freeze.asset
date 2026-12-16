@@ -1,0 +1,29 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a58f812416b694e08a2931b6911e063f, type: 3}
+  m_Name: Freeze
+  m_EditorClassIdentifier: Domain::App.Scripts.Domain.Items.AgingAura
+  _id: freeze
+  _affectedTag: {fileID: 11400000, guid: 72673b31842134b6f84f6a35e27d381f, type: 2}
+  _ageRate: 0
+  _shopHint:
+    m_TableReference:
+      m_TableCollectionName: GUID:9d5b36254377f4086ab725c71a8e12c8
+    m_TableEntryReference:
+      m_KeyId: 334487564
+      m_Key: 
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  references:
+    version: 2
+    RefIds: []

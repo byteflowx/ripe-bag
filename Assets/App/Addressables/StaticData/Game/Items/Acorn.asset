@@ -1,0 +1,59 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1293202ce98274fd4ab7d0511814bacc, type: 3}
+  m_Name: Acorn
+  m_EditorClassIdentifier: Domain::App.Scripts.Domain.Items.ItemDefinition
+  _id: acorn
+  _title:
+    m_TableReference:
+      m_TableCollectionName: GUID:9d5b36254377f4086ab725c71a8e12c8
+    m_TableEntryReference:
+      m_KeyId: 334487558
+      m_Key: 
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  _description:
+    m_TableReference:
+      m_TableCollectionName: GUID:9d5b36254377f4086ab725c71a8e12c8
+    m_TableEntryReference:
+      m_KeyId: 334487559
+      m_Key: 
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  _price: 2
+  _tags: []
+  _aura: {fileID: 0}
+  _requiresFinishedRun: 0
+  _stages:
+  - _label: Acorn
+    _fromAge: 0
+    _value: 1
+    _valuePerDay: 0
+    _leavesBag: 0
+    _icon: {fileID: 7388822144124034973, guid: f5b6bcefcca4149168fca1f3f362197c, type: 3}
+  - _label: Sprout
+    _fromAge: 4
+    _value: 6
+    _valuePerDay: 0
+    _leavesBag: 0
+    _icon: {fileID: 7388822144124034973, guid: b3052ab5cf3454178aeee87f377f1c5d, type: 3}
+  - _label: Tree
+    _fromAge: 8
+    _value: 15
+    _valuePerDay: 0
+    _leavesBag: 0
+    _icon: {fileID: 7388822144124034973, guid: 5dd76783c61cd4f4fa61c5e32ce9cd20, type: 3}
+  references:
+    version: 2
+    RefIds: []

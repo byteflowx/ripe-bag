@@ -1,0 +1,47 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1293202ce98274fd4ab7d0511814bacc, type: 3}
+  m_Name: Piggy
+  m_EditorClassIdentifier: Domain::App.Scripts.Domain.Items.ItemDefinition
+  _id: piggy
+  _title:
+    m_TableReference:
+      m_TableCollectionName: GUID:9d5b36254377f4086ab725c71a8e12c8
+    m_TableEntryReference:
+      m_KeyId: 334487556
+      m_Key: 
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  _description:
+    m_TableReference:
+      m_TableCollectionName: GUID:9d5b36254377f4086ab725c71a8e12c8
+    m_TableEntryReference:
+      m_KeyId: 334487557
+      m_Key: 
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  _price: 5
+  _tags: []
+  _aura: {fileID: 0}
+  _requiresFinishedRun: 0
+  _stages:
+  - _label: Piggy
+    _fromAge: 0
+    _value: 4
+    _valuePerDay: 1
+    _leavesBag: 0
+    _icon: {fileID: 7388822144124034973, guid: 5f1d9b51011824bc9b317fe1747b0eaa, type: 3}
+  references:
+    version: 2
+    RefIds: []

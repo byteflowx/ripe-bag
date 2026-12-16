@@ -1,0 +1,65 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1293202ce98274fd4ab7d0511814bacc, type: 3}
+  m_Name: Moth
+  m_EditorClassIdentifier: Domain::App.Scripts.Domain.Items.ItemDefinition
+  _id: moth
+  _title:
+    m_TableReference:
+      m_TableCollectionName: GUID:9d5b36254377f4086ab725c71a8e12c8
+    m_TableEntryReference:
+      m_KeyId: 334487552
+      m_Key: 
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  _description:
+    m_TableReference:
+      m_TableCollectionName: GUID:9d5b36254377f4086ab725c71a8e12c8
+    m_TableEntryReference:
+      m_KeyId: 334487553
+      m_Key: 
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  _price: 6
+  _tags: []
+  _aura: {fileID: 0}
+  _requiresFinishedRun: 0
+  _stages:
+  - _label: Caterpillar
+    _fromAge: 0
+    _value: 3
+    _valuePerDay: 0
+    _leavesBag: 0
+    _icon: {fileID: 7388822144124034973, guid: 1d7bbbc39ef624eae9d9cf70a2595bde, type: 3}
+  - _label: Cocoon
+    _fromAge: 2
+    _value: 5
+    _valuePerDay: 0
+    _leavesBag: 0
+    _icon: {fileID: 7388822144124034973, guid: 47c56642448c84824908b4ef878710e3, type: 3}
+  - _label: Butterfly
+    _fromAge: 5
+    _value: 18
+    _valuePerDay: 0
+    _leavesBag: 0
+    _icon: {fileID: 7388822144124034973, guid: 0eb9ad264f68f4a0090ae83075806fd2, type: 3}
+  - _label: Gone
+    _fromAge: 7
+    _value: 0
+    _valuePerDay: 0
+    _leavesBag: 1
+    _icon: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

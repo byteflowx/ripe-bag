@@ -1,0 +1,65 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1293202ce98274fd4ab7d0511814bacc, type: 3}
+  m_Name: Phone
+  m_EditorClassIdentifier: Domain::App.Scripts.Domain.Items.ItemDefinition
+  _id: phone
+  _title:
+    m_TableReference:
+      m_TableCollectionName: GUID:9d5b36254377f4086ab725c71a8e12c8
+    m_TableEntryReference:
+      m_KeyId: 334487554
+      m_Key: 
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  _description:
+    m_TableReference:
+      m_TableCollectionName: GUID:9d5b36254377f4086ab725c71a8e12c8
+    m_TableEntryReference:
+      m_KeyId: 334487555
+      m_Key: 
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  _price: 8
+  _tags: []
+  _aura: {fileID: 0}
+  _requiresFinishedRun: 0
+  _stages:
+  - _label: New
+    _fromAge: 0
+    _value: 7
+    _valuePerDay: 0
+    _leavesBag: 0
+    _icon: {fileID: 7388822144124034973, guid: 49fd31ad0836848c0ac4e22873a370ee, type: 3}
+  - _label: Old
+    _fromAge: 1
+    _value: 4
+    _valuePerDay: 0
+    _leavesBag: 0
+    _icon: {fileID: 7388822144124034973, guid: 2216881bd862b45d9afc1daa9a31272d, type: 3}
+  - _label: Broken
+    _fromAge: 3
+    _value: 0
+    _valuePerDay: 0
+    _leavesBag: 0
+    _icon: {fileID: 7388822144124034973, guid: ea2605fee5af04eae8780af443d8d376, type: 3}
+  - _label: Retro
+    _fromAge: 9
+    _value: 30
+    _valuePerDay: 0
+    _leavesBag: 0
+    _icon: {fileID: 7388822144124034973, guid: 105d6a5d6136d49f6bdbf6f0b52a3d79, type: 3}
+  references:
+    version: 2
+    RefIds: []
