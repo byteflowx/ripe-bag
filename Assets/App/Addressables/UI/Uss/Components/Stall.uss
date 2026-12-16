@@ -1,0 +1,108 @@
+.stall {
+    position: absolute;
+    left: var(--stall-left);
+    top: var(--stall-top);
+    width: var(--stall-width);
+    height: var(--stall-height);
+    border-bottom-width: 14px;
+    border-color: var(--color-card-lip);
+    border-radius: 40px;
+    background-color: var(--color-card);
+    overflow: hidden;
+}
+
+.stall__awning {
+    height: var(--awning-height);
+    flex-direction: row;
+    flex-shrink: 0;
+}
+
+.stall__stripe {
+    width: 61px;
+    flex-shrink: 0;
+    background-color: var(--color-red);
+}
+
+.stall__stripe--light {
+    background-color: var(--color-white);
+}
+
+.stall__shop {
+    flex-grow: 1;
+}
+
+.offers {
+    padding-top: 16px;
+    padding-left: var(--stall-padding);
+    flex-direction: row;
+    flex-wrap: wrap;
+}
+
+.offer {
+    width: var(--offer-width);
+    height: var(--offer-height);
+    margin-right: var(--offer-gap);
+    margin-bottom: var(--offer-gap);
+    padding: 10px 8px 8px;
+    align-items: center;
+    justify-content: flex-end;
+    border-width: 4px;
+    border-bottom-width: 8px;
+    border-color: var(--color-card-edge);
+    border-bottom-color: var(--color-card-lip);
+    border-radius: 34px;
+}
+
+.offer--disabled {
+    opacity: 0.5;
+}
+
+.offer__name {
+    margin: 0;
+    padding: 4px 0 0;
+    color: var(--color-ink);
+    font-size: 34px;
+    -unity-font-definition: var(--font-bold);
+    -unity-text-align: middle-center;
+    white-space: nowrap;
+}
+
+.offer__middle {
+    flex-grow: 1;
+    width: 100%;
+    align-items: center;
+    justify-content: center;
+}
+
+.offer__picture {
+    width: 112px;
+    height: 112px;
+    flex-shrink: 0;
+    -unity-background-scale-mode: scale-to-fit;
+}
+
+.offer__chart {
+    height: var(--offer-chart);
+    align-self: stretch;
+}
+
+.offer__aura {
+    height: var(--offer-aura);
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+}
+
+.offer__aura-icon {
+    width: 60px;
+    height: 60px;
+    margin: 0 3px;
+    -unity-background-scale-mode: scale-to-fit;
+}
+
+.offer__button {
+    width: 100%;
+    height: var(--button-height);
+    border-color: var(--color-pack-dark);
+    background-color: var(--color-pack);
+}

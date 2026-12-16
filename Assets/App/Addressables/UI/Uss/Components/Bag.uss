@@ -1,0 +1,115 @@
+.pack-handle {
+    position: absolute;
+    left: var(--handle-left);
+    top: var(--handle-top);
+    width: 250px;
+    height: 80px;
+    border-top-width: 22px;
+    border-left-width: 22px;
+    border-right-width: 22px;
+    border-color: var(--color-pack-dark);
+    border-top-left-radius: 56px;
+    border-top-right-radius: 56px;
+}
+
+.pack {
+    position: absolute;
+    left: var(--pack-left);
+    top: var(--pack-top);
+    width: var(--pack-width);
+    height: var(--pack-height);
+    padding: 32px 28px 0;
+    border-bottom-width: 26px;
+    border-color: var(--color-pack-dark);
+    border-top-left-radius: 84px;
+    border-top-right-radius: 84px;
+    border-bottom-left-radius: 52px;
+    border-bottom-right-radius: 52px;
+    background-color: var(--color-pack);
+}
+
+.pack__slots {
+    flex-direction: row;
+    flex-wrap: wrap;
+    margin-right: -18px;
+}
+
+.slot {
+    width: var(--slot-width);
+    height: var(--slot-height);
+    margin-right: 18px;
+    margin-bottom: 18px;
+    padding: 14px 12px 12px;
+    align-items: center;
+    justify-content: flex-end;
+    border-bottom-width: 8px;
+    border-color: var(--color-card-lip);
+    border-radius: 34px;
+    background-color: var(--color-card);
+}
+
+.slot--empty {
+    border-top-width: 12px;
+    border-bottom-width: 0;
+    border-color: var(--color-shade);
+    background-color: var(--color-pack-dark);
+}
+
+.slot__middle {
+    flex-grow: 1;
+    width: 100%;
+    align-items: center;
+    justify-content: center;
+}
+
+.slot__picture {
+    width: var(--slot-picture);
+    height: var(--slot-picture);
+    flex-shrink: 0;
+    -unity-background-scale-mode: scale-to-fit;
+}
+
+.slot__chart {
+    height: var(--slot-chart);
+    align-self: stretch;
+}
+
+.slot__pips {
+    flex-grow: 1;
+    height: var(--slot-pips);
+    flex-direction: row;
+    flex-wrap: wrap;
+    align-content: center;
+    align-items: center;
+    justify-content: center;
+}
+
+.slot__pip {
+    width: 26px;
+    height: 26px;
+    margin: 6px;
+    border-radius: 13px;
+    background-color: var(--color-bar);
+}
+
+.slot__speed {
+    position: absolute;
+    left: 16px;
+    bottom: var(--speed-bottom);
+    width: 56px;
+    height: 56px;
+}
+
+.slot__button {
+    width: 100%;
+    height: var(--button-height);
+}
+
+.slot__away {
+    position: absolute;
+    left: 30%;
+    top: 20%;
+    width: 130px;
+    height: 130px;
+    -unity-background-scale-mode: scale-to-fit;
+}

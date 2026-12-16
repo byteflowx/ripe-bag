@@ -1,0 +1,53 @@
+.chart {
+    flex-direction: row;
+    justify-content: center;
+    padding: 8px 0 28px;
+}
+
+.chart__column {
+    flex-grow: 1;
+    flex-basis: 0;
+    max-width: 30px;
+    padding: 0 2px;
+    justify-content: flex-end;
+    border-bottom-width: 4px;
+    border-color: var(--color-card-edge);
+}
+
+.chart__column--past {
+    opacity: 0.5;
+}
+
+.chart__column--today {
+    border-color: var(--color-ink);
+}
+
+.chart__bar {
+    width: 100%;
+    border-top-left-radius: 6px;
+    border-top-right-radius: 6px;
+    background-color: var(--color-bar);
+}
+
+.chart__column--today .chart__bar {
+    background-color: var(--color-ink);
+}
+
+.chart__column--fair .chart__bar {
+    background-color: var(--color-red);
+}
+
+.chart__marker {
+    position: absolute;
+    left: 0;
+    top: 100%;
+    right: 0;
+    height: 32px;
+    margin-top: 6px;
+    align-items: center;
+}
+
+.chart__marker-icon {
+    width: 40px;
+    height: 32px;
+}

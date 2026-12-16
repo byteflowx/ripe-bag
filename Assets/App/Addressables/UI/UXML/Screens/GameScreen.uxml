@@ -1,0 +1,65 @@
+<ui:UXML xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" noNamespaceSchemaLocation="../../../../../../UIElementsSchema/UIElements.xsd" editor-extension-mode="False">
+    <ui:VisualElement name="gameScreen" class="screen game">
+        <ui:VisualElement name="gameSky" picking-mode="Ignore" class="game__sky"/>
+        <ui:VisualElement name="gameFloor" picking-mode="Ignore" class="game__floor"/>
+        <ui:VisualElement name="gameStage" picking-mode="Ignore" class="game__stage">
+            <ui:VisualElement name="fairFlags" picking-mode="Ignore" class="game__flags"/>
+            <ui:VisualElement name="coinCounter" picking-mode="Ignore" class="coins">
+                <ui:VisualElement name="coinIcon" class="icon icon--coin coins__icon"/>
+                <ui:Label name="coinValue" class="coins__value"/>
+            </ui:VisualElement>
+            <ui:VisualElement name="goalBar" picking-mode="Ignore" class="goal">
+                <ui:VisualElement name="goalTrack" picking-mode="Ignore" class="goal__track">
+                    <ui:VisualElement name="goalFill" picking-mode="Ignore" class="goal__fill"/>
+                </ui:VisualElement>
+            </ui:VisualElement>
+            <ui:VisualElement name="toolbar" picking-mode="Ignore" class="toolbar">
+                <ui:VisualElement name="bookButton" class="btn toolbar__button">
+                    <ui:VisualElement name="bookIcon" class="icon icon--book toolbar__icon"/>
+                </ui:VisualElement>
+                <ui:VisualElement name="soundButton" class="btn toolbar__button">
+                    <ui:VisualElement name="soundIcon" class="icon icon--sound-on toolbar__icon toolbar__icon--tinted"/>
+                </ui:VisualElement>
+                <ui:VisualElement name="againButton" class="btn toolbar__button">
+                    <ui:VisualElement name="againIcon" class="icon icon--again toolbar__icon toolbar__icon--tinted"/>
+                </ui:VisualElement>
+            </ui:VisualElement>
+            <ui:VisualElement name="dayStrip" picking-mode="Ignore" class="days"/>
+            <ui:VisualElement name="packHandle" picking-mode="Ignore" class="pack-handle"/>
+            <ui:VisualElement name="pack" class="pack">
+                <ui:VisualElement name="bagSlots" class="pack__slots"/>
+            </ui:VisualElement>
+            <ui:VisualElement name="stall" class="stall">
+                <ui:VisualElement name="stallAwning" picking-mode="Ignore" class="stall__awning"/>
+                <ui:VisualElement name="stallShop" class="stall__shop"/>
+            </ui:VisualElement>
+            <ui:VisualElement name="night" picking-mode="Ignore" class="night"/>
+            <ui:VisualElement name="dayPlus" picking-mode="Ignore" class="day-plus">
+                <ui:VisualElement name="dayPlusIcon" class="icon icon--sun day-plus__icon"/>
+                <ui:Label name="dayPlusLabel" text="+1" class="day-plus__label"/>
+            </ui:VisualElement>
+            <ui:VisualElement name="tutorial" picking-mode="Ignore" class="tutorial tutorial--hidden">
+                <ui:VisualElement name="tutorialHole" picking-mode="Ignore" class="tutorial__hole">
+                    <ui:VisualElement name="tutorialDim" picking-mode="Ignore" class="tutorial__dim"/>
+                    <ui:VisualElement name="tutorialRing" picking-mode="Ignore" class="tutorial__ring"/>
+                    <ui:VisualElement name="tutorialPulse" picking-mode="Ignore" class="tutorial__ring"/>
+                </ui:VisualElement>
+                <ui:VisualElement name="tutorialBubble" class="bubble">
+                    <ui:VisualElement name="bubbleArrow" picking-mode="Ignore" class="icon icon--pointer bubble__arrow"/>
+                    <ui:VisualElement name="bubbleHead" class="bubble__head">
+                        <ui:VisualElement name="bubbleIcon" class="icon bubble__icon"/>
+                        <ui:Label name="bubbleFirstLine" class="bubble__text"/>
+                    </ui:VisualElement>
+                    <ui:Label name="bubbleRest" class="bubble__text"/>
+                    <ui:VisualElement name="bubbleOk" class="btn bubble__ok">
+                        <ui:Label name="bubbleOkLabel" class="btn__label"/>
+                    </ui:VisualElement>
+                    <ui:VisualElement name="bubbleSkip" class="btn bubble__skip">
+                        <ui:VisualElement name="bubbleSkipIcon" class="icon icon--close bubble__skip-icon"/>
+                    </ui:VisualElement>
+                </ui:VisualElement>
+            </ui:VisualElement>
+            <ui:VisualElement name="effects" picking-mode="Ignore" class="effects"/>
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>

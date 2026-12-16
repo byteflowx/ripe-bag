@@ -1,0 +1,135 @@
+.tutorial {
+    position: absolute;
+    left: 0;
+    top: 0;
+    right: 0;
+    bottom: 0;
+}
+
+.tutorial--hidden {
+    display: none;
+}
+
+.tutorial__hole {
+    position: absolute;
+}
+
+.tutorial__dim {
+    position: absolute;
+    left: -4009px;
+    top: -4009px;
+    right: -4009px;
+    bottom: -4009px;
+    border-width: 4000px;
+    border-color: var(--color-dim);
+    border-radius: 4053px;
+}
+
+.tutorial__ring {
+    position: absolute;
+    left: -9px;
+    top: -9px;
+    right: -9px;
+    bottom: -9px;
+    border-width: 9px;
+    border-color: var(--color-white);
+    border-radius: 53px;
+}
+
+.bubble {
+    position: absolute;
+    width: 580px;
+    padding: 34px 40px;
+    align-items: center;
+    border-bottom-width: 14px;
+    border-color: var(--color-bubble-shadow);
+    border-radius: 38px;
+    background-color: var(--color-white);
+}
+
+.bubble__arrow {
+    position: absolute;
+    width: 56px;
+    height: 56px;
+    -unity-background-image-tint-color: var(--color-white);
+    display: none;
+}
+
+.bubble--below .bubble__arrow {
+    top: -42px;
+    display: flex;
+}
+
+.bubble--above .bubble__arrow {
+    bottom: -42px;
+    rotate: 180deg;
+    display: flex;
+}
+
+.bubble--right .bubble__arrow {
+    left: -42px;
+    top: 50%;
+    margin-top: -28px;
+    rotate: -90deg;
+    display: flex;
+}
+
+.bubble--left .bubble__arrow {
+    right: -42px;
+    top: 50%;
+    margin-top: -28px;
+    rotate: 90deg;
+    display: flex;
+}
+
+.bubble__head {
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+}
+
+.bubble__icon {
+    width: 52px;
+    height: 52px;
+    margin-right: 4px;
+    display: none;
+}
+
+.bubble__icon--visible {
+    display: flex;
+}
+
+.bubble__text {
+    margin: 0;
+    padding: 0;
+    color: var(--color-ink);
+    font-size: 46px;
+    -unity-font-definition: var(--font-bold);
+    -unity-text-align: upper-center;
+    white-space: normal;
+}
+
+.bubble__ok {
+    min-width: 220px;
+    height: 96px;
+    margin-top: 26px;
+    border-color: var(--color-pack-dark);
+    background-color: var(--color-pack);
+}
+
+.bubble__skip {
+    position: absolute;
+    right: -22px;
+    top: -30px;
+    width: 76px;
+    height: 76px;
+    padding: 0;
+    border-bottom-width: 0;
+    border-radius: 38px;
+    background-color: var(--color-ink);
+}
+
+.bubble__skip-icon {
+    width: 40px;
+    height: 40px;
+}

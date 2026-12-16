@@ -1,0 +1,66 @@
+.btn {
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    padding: 0 14px;
+    border-bottom-width: 8px;
+    border-color: var(--color-red-dark);
+    border-radius: 22px;
+    background-color: var(--color-red);
+    color: var(--color-white);
+    font-size: 44px;
+    -unity-font-definition: var(--font-bold);
+}
+
+.btn:active {
+    translate: 0 5px;
+}
+
+.btn__icon {
+    width: 48px;
+    height: 48px;
+}
+
+.btn__label {
+    margin: 0;
+    padding: 0;
+    color: var(--color-white);
+    -unity-text-align: middle-center;
+    white-space: nowrap;
+}
+
+.btn__label--spaced {
+    margin-left: 12px;
+}
+
+.btn.btn--muted {
+    border-color: var(--color-card-lip);
+    background-color: var(--color-card-edge);
+}
+
+.btn--muted .btn__label {
+    color: var(--color-ink);
+}
+
+.btn--muted .icon--trash {
+    -unity-background-image-tint-color: var(--color-ink);
+}
+
+.btn.btn--disabled {
+    border-color: var(--color-card-lip);
+    background-color: var(--color-card-edge);
+}
+
+.btn--disabled .btn__label {
+    color: var(--color-ink);
+}
+
+.btn.btn--disabled:active {
+    translate: 0 0;
+}
+
+.btn.btn--armed {
+    border-color: var(--color-red-dark);
+    background-color: var(--color-red);
+}

@@ -1,0 +1,50 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: da96153931e454333a7a3df162625608, type: 3}
+  m_Name: UIAssetsConfig
+  m_EditorClassIdentifier: Assembly-CSharp::App.Codebase.StaticData.UIAssetsConfig
+  _themeSettings: {fileID: 11400000, guid: bd489e183d26e4d81bd0606f047f986c, type: 2}
+  _mainLayout:
+    m_AssetGUID: b021addde43ac4ddbacda21b0791b41b
+    m_SubObjectName: 
+    m_SubObjectType: 
+    m_SubObjectGUID: 
+    m_EditorAssetChanged: 0
+  _views:
+  - key: GameScreen
+    value:
+      m_AssetGUID: 8c3164e241f8d411cad023873d509c23
+      m_SubObjectName: 
+      m_SubObjectType: 
+      m_SubObjectGUID: 
+      m_EditorAssetChanged: 0
+  - key: CollectionPopup
+    value:
+      m_AssetGUID: 4d91c42fb631b412ca7fb3d2381e1b49
+      m_SubObjectName: 
+      m_SubObjectType: 
+      m_SubObjectGUID: 
+      m_EditorAssetChanged: 0
+  - key: BootstrapErrorPopup
+    value:
+      m_AssetGUID: e836f3322857a458daccb4a83d60c07b
+      m_SubObjectName: 
+      m_SubObjectType: 
+      m_SubObjectGUID: 
+      m_EditorAssetChanged: 0
+  - key: GameOverPopup
+    value:
+      m_AssetGUID: cbbbbe3d085d949fc9068ba1f8386b71
+      m_SubObjectName: 
+      m_SubObjectType: 
+      m_SubObjectGUID: 
+      m_EditorAssetChanged: 0

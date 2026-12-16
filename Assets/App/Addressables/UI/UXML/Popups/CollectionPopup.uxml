@@ -1,0 +1,19 @@
+<ui:UXML xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" noNamespaceSchemaLocation="../../../../../../UIElementsSchema/UIElements.xsd" editor-extension-mode="False">
+    <ui:VisualElement name="collectionPopup" class="popup popup--hidden collection">
+        <ui:VisualElement name="collectionHeader" class="collection__header">
+            <ui:VisualElement name="collectionTitle" class="collection__title">
+                <ui:VisualElement name="collectionBook" class="icon icon--book collection__book"/>
+                <ui:Label name="collectionProgress" class="collection__progress"/>
+            </ui:VisualElement>
+            <ui:VisualElement name="forgetButton" class="btn collection__button">
+                <ui:VisualElement name="forgetIcon" class="icon icon--trash collection__icon"/>
+            </ui:VisualElement>
+            <ui:VisualElement name="closeButton" class="btn collection__button">
+                <ui:VisualElement name="closeIcon" class="icon icon--close collection__icon"/>
+            </ui:VisualElement>
+        </ui:VisualElement>
+        <ui:ScrollView name="collectionItems" mode="Vertical" horizontal-scroller-visibility="Hidden" vertical-scroller-visibility="Hidden" class="collection__items">
+            <ui:VisualElement name="collectionGrid" class="collection__grid"/>
+        </ui:ScrollView>
+    </ui:VisualElement>
+</ui:UXML>

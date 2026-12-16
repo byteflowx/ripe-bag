@@ -1,0 +1,32 @@
+using System.Collections.Generic;
+using App.Scripts.Engine.AssetReferences;
+using App.Scripts.UI.Toolkit.Base;
+using UnityEngine;
+
+namespace App.Scripts.UI.StaticData
+{
+    [CreateAssetMenu(fileName = "UIAssetsConfig", menuName = "App/UI Assets Config")]
+    public sealed class UIAssetsConfig : ScriptableObject
+    {
+        [Header("Infrastructure")]
+        [SerializeField] private ThemeSettings _themeSettings; 
+
+        [Header("Main Layout")]
+        [SerializeField] private AssetReferenceVisualTreeAsset _mainLayout;
+
+        [Header("Views by presenter class name")]
+        [SerializeField] private Dictionary<string, AssetReferenceVisualTreeAsset> _views;
+
+        public ThemeSettings ThemeSettings => _themeSettings;
+        public AssetReferenceVisualTreeAsset MainLayout => _mainLayout;
+        public IReadOnlyDictionary<string, AssetReferenceVisualTreeAsset> Views => _views;
+
+        public AssetReferenceVisualTreeAsset GetAsset<T>() where T : UIView
+        {
+            if (!_views.TryGetValue(typeof(T).Name, out AssetReferenceVisualTreeAsset asset))
+                throw new KeyNotFoundException($"'{typeof(T).Name}' has no entry in UIAssetsConfig");
+
+            return asset;
+        }
+    }
+}

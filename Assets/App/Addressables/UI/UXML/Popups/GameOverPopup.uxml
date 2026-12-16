@@ -1,0 +1,10 @@
+<ui:UXML xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" noNamespaceSchemaLocation="../../../../../../UIElementsSchema/UIElements.xsd" editor-extension-mode="False">
+    <ui:VisualElement name="gameOverPopup" class="popup popup--hidden game-over">
+        <ui:Label name="gameOverTitle" class="game-over__title"/>
+        <ui:VisualElement name="gameOverRestart" class="btn game-over__button">
+            <ui:VisualElement name="gameOverRestartIcon" class="icon icon--again btn__icon"/>
+            <ui:Label name="gameOverRestartLabel" class="btn__label btn__label--spaced"/>
+        </ui:VisualElement>
+        <ui:VisualElement name="gameOverConfetti" picking-mode="Ignore" class="game-over__confetti"/>
+    </ui:VisualElement>
+</ui:UXML>

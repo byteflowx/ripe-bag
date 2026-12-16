@@ -1,0 +1,7 @@
+.bootstrap-error__image {
+    width: var(--size-bootstrap-error-image);
+    height: var(--size-bootstrap-error-image);
+    align-self: center;
+    background-image: url('/Assets/App/Addressables/UI/Images/Offline.svg');
+    -unity-background-scale-mode: scale-to-fit;
+}

@@ -1,0 +1,63 @@
+.icon {
+    flex-shrink: 0;
+    -unity-background-scale-mode: scale-to-fit;
+}
+
+.icon--coin {
+    background-image: url('/Assets/App/Addressables/UI/Images/Icons/Coin.svg');
+}
+
+.icon--book {
+    background-image: url('/Assets/App/Addressables/UI/Images/Icons/Book.svg');
+}
+
+.icon--sound-on {
+    background-image: url('/Assets/App/Addressables/UI/Images/Icons/SoundOn.svg');
+}
+
+.icon--sound-off {
+    background-image: url('/Assets/App/Addressables/UI/Images/Icons/SoundOff.svg');
+}
+
+.icon--again {
+    background-image: url('/Assets/App/Addressables/UI/Images/Icons/Again.svg');
+}
+
+.icon--close {
+    background-image: url('/Assets/App/Addressables/UI/Images/Icons/Close.svg');
+}
+
+.icon--trash {
+    background-image: url('/Assets/App/Addressables/UI/Images/Icons/Trash.svg');
+}
+
+.icon--sun {
+    background-image: url('/Assets/App/Addressables/UI/Images/Icons/Sun.svg');
+}
+
+.icon--moon {
+    background-image: url('/Assets/App/Addressables/UI/Images/Icons/Moon.svg');
+}
+
+.icon--star-on {
+    background-image: url('/Assets/App/Addressables/UI/Images/Icons/StarOn.svg');
+}
+
+.icon--star-off {
+    background-image: url('/Assets/App/Addressables/UI/Images/Icons/StarOff.svg');
+}
+
+.icon--pointer {
+    background-image: url('/Assets/App/Addressables/UI/Images/Icons/Pointer.svg');
+    -unity-background-image-tint-color: var(--color-ink);
+}
+
+.icon--pause {
+    background-image: url('/Assets/App/Addressables/UI/Images/Icons/Pause.svg');
+    -unity-background-image-tint-color: var(--color-pack);
+}
+
+.icon--fast {
+    background-image: url('/Assets/App/Addressables/UI/Images/Icons/Fast.svg');
+    -unity-background-image-tint-color: var(--color-red);
+}

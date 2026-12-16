@@ -1,0 +1,33 @@
+.game-over {
+    padding: 64px 80px;
+    border-bottom-width: 14px;
+    border-color: var(--color-card-lip);
+    align-items: center;
+    border-radius: 48px;
+}
+
+.game-over__title {
+    margin: 0;
+    padding: 0;
+    color: var(--color-ink);
+    font-size: 96px;
+    -unity-font-definition: var(--font-display);
+    -unity-text-align: middle-center;
+    white-space: nowrap;
+}
+
+.game-over__button {
+    height: 118px;
+    margin-top: 56px;
+    padding: 0 56px;
+    font-size: 54px;
+}
+
+.game-over__confetti {
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    width: 1920px;
+    height: 1920px;
+    translate: -50% -50%;
+}

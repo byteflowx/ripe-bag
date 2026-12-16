@@ -1,0 +1,15 @@
+.slot__middle {
+    flex-direction: row;
+}
+
+.offer__middle {
+    flex-direction: row;
+}
+
+.slot__chart {
+    flex-grow: 1;
+}
+
+.offer__chart {
+    flex-grow: 1;
+}
