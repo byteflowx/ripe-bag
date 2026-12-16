@@ -1,0 +1,33 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d36c8cdfdd9574402b947293696bce37, type: 3}
+  m_Name: AudioLibrary
+  m_EditorClassIdentifier: Engine::App.Scripts.Engine.Audio.AudioLibrary
+  _sounds:
+  - key: Buy
+    value: {fileID: 11400000, guid: 3fe079df7a6b94571b8461dc26b53239, type: 2}
+  - key: Sell
+    value: {fileID: 11400000, guid: 1f4e0bf9eed0b4b699a643efe2bcfe55, type: 2}
+  - key: ThrowAway
+    value: {fileID: 11400000, guid: c4f2cbddd773e4f04918c623f75e1d63, type: 2}
+  - key: Wait
+    value: {fileID: 11400000, guid: 8b56b575ea9334bd1a9c1cf0572e3f51, type: 2}
+  - key: StageUp
+    value: {fileID: 11400000, guid: 76ee9e26bc7a74d07b155947a91c5744, type: 2}
+  - key: StageDown
+    value: {fileID: 11400000, guid: e8f9ad2480be94914bde727dd554da15, type: 2}
+  - key: FairDay
+    value: {fileID: 11400000, guid: 8625da5b48e134535b3ec6d1e69206ec, type: 2}
+  - key: Finish
+    value: {fileID: 11400000, guid: 870161c56dcf145bf98058068597d57b, type: 2}
+  - key: Tip
+    value: {fileID: 11400000, guid: e4be63f0334d54fe2845a3a259686988, type: 2}

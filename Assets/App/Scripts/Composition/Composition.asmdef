@@ -1,0 +1,22 @@
+{
+    "name": "Composition",
+    "rootNamespace": "",
+    "references": [
+        "GUID:b0214a6008ed146ff8f122a6a9c2f6cc",
+        "GUID:be9b6ede069bd4809921753a1c05e8e1",
+        "GUID:f51ebe6a0ceec4240a699833d6309b23",
+        "GUID:02368f718baf7400c848c5c30f371444",
+        "GUID:048d6c1bba68e40ed8af52401f310d9c",
+        "GUID:7b92969528b774506bfbae311446e45a",
+        "GUID:8a825fa94ae244a639a45576ec28179a"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}
